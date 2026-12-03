@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "record-where-you-bought-each-watch",
+  "date": "2026-12-04",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/dialtrail/runs/2026-12-04-record-where-you-bought-each-watch",
+  "langs": {
+   "zh-Hant": {
+    "title": "怎麼記下每支錶在哪裡買的：店家、城市、外幣匯率和退稅，一起記在錶背",
+    "desc": "有好幾支錶，幾年後還記得在哪裡買、付了多少外幣、退了多少稅嗎？整理要記哪些欄位，以及藏錶怎麼把購買地點、匯率、收據、保固和足跡地圖放在同一支錶的背面。",
+    "hero_alt": "藏錶的錶背與足跡畫面：上方是購買地點的小地圖、店家、城市與日期，另一張是世界地圖上的錶盤圖釘與時間軸"
+   },
+   "zh-Hans": {
+    "title": "怎么记下每块表在哪里买的：店家、城市、外币汇率和退税，一起记在表背",
+    "desc": "有好几块表，几年后还记得在哪里买、付了多少外币、退了多少税吗？整理要记哪些栏位，以及藏表怎么把购买地点、汇率、收据、保修和足迹地图放在同一块表的背面。",
+    "hero_alt": "藏表的表背与足迹画面：上方是购买地点的小地图、店家、城市与日期，另一张是世界地图上的表盘图钉与时间轴"
+   },
+   "en": {
+    "title": "How to Track Where You Bought Each Watch: Shop, Rate, Tax",
+    "desc": "Own several watches? Here's what to record about each purchase: shop, city, currency, exchange rate, tax refund, and how Dialtrail keeps it on the watch back.",
+    "hero_alt": "Dialtrail's watch back and footprints screens: a small map of the purchase location, shop, city and date on top, and a world map with watch dial pins and a timeline below on another screen"
+   },
+   "es": {
+    "title": "Cómo registrar dónde compraste cada reloj: tienda y cambio",
+    "desc": "¿Tienes varios relojes? Esto es lo que anotar de cada compra: tienda, ciudad, moneda, cambio y devolución de impuestos, y cómo Dialtrail lo guarda en reverso.",
+    "hero_alt": "Las pantallas de reverso e historial de Dialtrail: arriba, un pequeño mapa del lugar de compra, la tienda, la ciudad y la fecha, y en otra pantalla, un mapa mundial con chinchetas de esferas de reloj y una línea de tiempo debajo"
+   },
+   "de": {
+    "title": "Wo du jede Uhr gekauft hast: Laden, Kurs, Steuer erfassen",
+    "desc": "Mehrere Uhren? So hältst du jeden Kauf fest: Laden, Stadt, Währung, Kurs, Steuererstattung – und wie Dialtrail das auf der Rückseite jeder Uhr speichert.",
+    "hero_alt": "Die Rückseite und die Spuren-Ansicht von Dialtrail: oben eine kleine Karte des Kauforts mit Geschäft, Stadt und Datum, auf einem anderen Bildschirm darunter eine Weltkarte mit Zifferblatt-Stecknadeln und einer Zeitleiste"
+   },
+   "fr": {
+    "title": "Noter où vous avez acheté chaque montre : boutique, taux, détaxe",
+    "desc": "Plusieurs montres ? Notez boutique, ville, devise, taux et détaxe pour chaque achat. Dialtrail garde tout cela au dos de la montre.",
+    "hero_alt": "Écrans Dialtrail du dos de la montre et du Parcours : une petite carte du lieu d'achat, la boutique, la ville et la date en haut, et sur un autre écran une carte du monde avec des épingles en forme de cadran et une chronologie en bas"
+   },
+   "pt-BR": {
+    "title": "Como registrar onde comprou cada relógio: loja, câmbio e imposto",
+    "desc": "Tem vários relógios? Anote loja, cidade, moeda, câmbio e reembolso de cada compra, tudo guardado no verso do relógio no Dialtrail.",
+    "hero_alt": "Telas de verso do relógio e de Trilha do Dialtrail: um pequeno mapa do local de compra, loja, cidade e data no topo, e em outra tela um mapa-múndi com marcadores em forma de mostrador e uma linha do tempo abaixo"
+   },
+   "ja": {
+    "title": "時計をどこで買ったか記録する方法：ショップ、都市、外貨レート、免税を裏面にまとめる",
+    "desc": "時計を何本も持っていると、何年か後にどこで買い、外貨でいくら払い、いくら免税されたか覚えていますか？記録すべき項目と、Dialtrailが購入場所、レート、レシート、保証、足跡地図を同じ時計の裏面にまとめる方法を紹介します。",
+    "hero_alt": "Dialtrailの裏面と足跡の画面：上は購入場所の小さな地図、ショップ、都市、日付。もう一枚は世界地図上の時計盤のピンとタイムライン"
+   },
+   "ko": {
+    "title": "시계 구매처 기록하는 법: 매장, 도시, 환율과 세금 환급까지 뒷면에 정리하기",
+    "desc": "시계가 여러 개면 몇 년 후에도 어디서 샀는지, 환율과 세금 환급까지 기억하시나요? 기록할 항목과 Dialtrail이 구매 장소·환율·영수증·보증·여정 지도를 뒷면에 모아두는 방법을 정리했어요.",
+    "hero_alt": "Dialtrail의 뒷면과 여정 화면: 위쪽은 구매 장소의 작은 지도, 매장, 도시와 날짜, 다른 화면은 세계 지도 위의 시계 모양 핀과 타임라인"
+   },
+   "vi": {
+    "title": "Cách ghi lại nơi mua từng chiếc đồng hồ: cửa hàng, thành phố, tỷ giá ngoại tệ và hoàn thuế, lưu ở mặt sau",
+    "desc": "Vài năm sau còn nhớ mua đồng hồ ở đâu, trả bao nhiêu ngoại tệ? Dialtrail lưu nơi mua, tỷ giá, hóa đơn và bảo hành ở mặt sau.",
+    "hero_alt": "Màn hình Mặt sau và Dấu chân của Dialtrail: phía trên là bản đồ nhỏ của nơi mua, cửa hàng, thành phố và ngày mua, ảnh khác là các ghim mặt đồng hồ trên bản đồ thế giới cùng dòng thời gian"
+   }
+  }
+ }
+]
