@@ -258,3 +258,36 @@ section h2 { font-size: clamp(2.1rem, 1.5rem + 2vw, 3.5rem); line-height: 1.1; }
   .bezel { border-radius: 2.1rem; } .bezel img { border-radius: 1.75rem; }
 }
 .cjk .btn .cnt { font-style: normal; font-size: .95rem; }
+
+/* 3b 細節：左右滑的 UI 陳列（深色底、細黃銅框手機） */
+.face { padding-bottom: clamp(3rem, 2rem + 3vw, 5rem); }
+.gallery { padding-top: clamp(3rem, 2rem + 3vw, 5rem); border-top: 1px solid rgba(184, 149, 90, .18); overflow: clip;
+  background: radial-gradient(70% 60% at 50% 40%, #141C2C 0%, var(--ink) 70%); }
+.gal-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 3rem; }
+.gal-head h2 { margin: 0; }
+.gal-ctrl { display: flex; align-items: center; gap: 1.2rem; flex-shrink: 0; }
+.gal-ctrl[hidden] { display: none; }
+.gal-btn { width: 3.25rem; height: 3.25rem; display: grid; place-items: center; border: 1px solid var(--brass); border-radius: 50%; background: transparent; color: var(--on-dark); cursor: pointer; transition: background .25s, color .25s, opacity .25s; }
+.gal-btn:hover:not(:disabled) { background: var(--brass); color: var(--ink); }
+.gal-btn:disabled { opacity: .3; cursor: default; }
+.gal-btn:focus-visible, .gal:focus-visible { outline: 1px solid var(--brass); outline-offset: 4px; }
+.gal-count { font: italic 400 1.1rem/1 "Cormorant Garamond", serif; color: var(--on-dark-3); font-variant-numeric: tabular-nums; min-width: 4.2rem; text-align: center; }
+.gal-count b { font-weight: 400; color: var(--brass); font-size: 1.5rem; }
+.gal { --edge: calc((100% - min(76rem, 100% - 2 * var(--gut))) / 2); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); scrollbar-width: none; }
+.gal::-webkit-scrollbar { display: none; }
+@media (prefers-reduced-motion: no-preference) { .gal { scroll-behavior: smooth; } }
+.gal-track { list-style: none; margin: 0; padding: 0 var(--edge) 1rem; display: flex; gap: clamp(1.25rem, 2.5vw, 2.5rem); width: max-content; }
+.gal-item { scroll-snap-align: start; width: clamp(13.5rem, 19vw, 17rem); }
+.gal-item figure { margin: 0; }
+.gal-item .bezel { padding: .4rem; border-radius: 2.3rem; }
+.gal-item .bezel img { border-radius: 1.95rem; }
+.gal-item figcaption { position: relative; margin-top: 1.6rem; padding-top: 1.1rem; border-top: 1px solid var(--brass-line); }
+.gal-n { position: absolute; right: 0; top: 1rem; font: italic 400 1rem/1 "Cormorant Garamond", serif; color: var(--on-dark-3); }
+.gal-item .kicker { margin: 0 0 .5rem; padding-right: 2rem; }
+.gal-item figcaption p:last-child { margin: 0; font-size: .875rem; line-height: 1.7; color: var(--on-dark-2); }
+.gal-bar { height: 1px; margin-top: 2.2rem; background: rgba(184, 149, 90, .22); }
+.gal-bar span { display: block; height: 1px; width: 10%; background: var(--brass); transition: width .2s; }
+@media (max-width: 52rem) {
+  .gal-head { flex-direction: column; align-items: flex-start; gap: 1.6rem; margin-bottom: 2.2rem; }
+  .gal-item { width: min(64vw, 15rem); }
+}
